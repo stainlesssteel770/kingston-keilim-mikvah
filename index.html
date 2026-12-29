@@ -1,101 +1,438 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kingston Keilim Mikvah</title>
-<meta name="description" content="Kingston Keilim Mikvah — Kingston, PA. Details coming soon. Questions: info@kingstonkeilim.org">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a44'/%3E%3Cpath d='M14 38c6-7 10 7 16 0s10 7 16 0' fill='none' stroke='%238fc3dd' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M14 48c6-7 10 7 16 0s10 7 16 0' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linecap='round' opacity='.85'/%3E%3C/svg%3E">
+<html lang="en"><head><meta charset="utf-8"><title>Kingston Keilim Mikvah</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Help build a mikvah for keilim in Kingston. Choose a gift and watch how far it brings the building.">
+<meta name="theme-color" content="#0f5257">
+<meta property="og:type" content="website"><meta property="og:title" content="Help us build the Kingston Keilim Mikvah"><meta property="og:description" content="Choose a gift and watch how far it brings the building.">
+<meta property="og:url" content="https://kingstonkeilim.org/"><meta property="og:image" content="https://kingstonkeilim.org/finished.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%230f5257'/%3E%3Cpath d='M14 28c6-7 12 7 18 0s12 7 18 0M14 41c6-7 12 7 18 0s12 7 18 0' fill='none' stroke='%23ffb98a' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap">
 <style>
-  :root {
-    --navy: #0f2a44;
-    --navy-soft: #1c3d5e;
-    --water: #5b8fb3;
-    --water-light: #dbeef5;
-    --ink: #1e2e3d;
-    --muted: #4a5a6a;
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: #ffffff;
-    color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    font-size: 18px;
-    line-height: 1.65;
-    text-align: center;
-  }
-  main {
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 72px 24px 48px;
-  }
-  .hebrew {
-    margin: 0 0 28px;
-    color: var(--navy);
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 22px;
-    letter-spacing: 0.02em;
-  }
-  h1 {
-    margin: 0;
-    color: var(--navy);
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(2.1rem, 9vw, 3.4rem);
-    font-weight: 400;
-    line-height: 1.15;
-    letter-spacing: 0.01em;
-  }
-  .rule {
-    width: 56px;
-    height: 2px;
-    margin: 32px auto;
-    background: var(--water);
-    border: 0;
-  }
-  .wave { display: block; width: 180px; height: 28px; margin: 8px auto 32px; color: var(--water); }
-  .wave path { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
-  p { margin: 0 0 20px; }
-  .coming {
-    color: var(--navy-soft);
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(1.25rem, 5.5vw, 1.6rem);
-    line-height: 1.4;
-  }
-  .contact { color: var(--muted); font-size: 17px; }
-  a { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
-  a:hover, a:focus-visible { color: #083a5e; }
-  a:focus-visible { outline: 3px solid var(--water); outline-offset: 3px; }
-  footer {
-    margin-top: 72px;
-    padding-top: 24px;
-    border-top: 1px solid var(--water-light);
-    color: var(--muted);
-    font-size: 16px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-  }
-  @media (max-width: 400px) {
-    main { padding: 56px 20px 40px; }
-    body { font-size: 17px; }
-    .hebrew { font-size: 20px; }
-    footer { margin-top: 56px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    * { animation: none !important; }
-  }
+*{box-sizing:border-box;min-width:0}
+:root{color-scheme:light;--ink:#0c2f33;--soft:#48666a;--teal:#0f5257;--deep:#0a3a3f;--foam:#eef9f7;--aqua:#d5f1ed;--water:#bfe9e3;--sea:#3aa8a1;--apri:#ffb07c;--peach:#ffe9da;--line:#dbe9e7;--r:26px;--ease:cubic-bezier(.22,.9,.3,1);--lift:0 1px 2px rgb(10 58 63/.06),0 18px 50px -12px rgb(10 58 63/.28)}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,.n,.cap b,.next b,.thanks b,li .c,.brand{font-family:Urbanist,Figtree,system-ui,sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}p{margin:0}a{color:inherit}
+h2{font-size:clamp(32px,4vw,52px)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}:focus-visible{outline:3px solid #ff8d4d;outline-offset:3px}[hidden]{display:none!important}
+button,input,fieldset label,.steps button{transition:background-color .3s,color .3s,border-color .3s,box-shadow .35s,transform .35s var(--ease),opacity .3s}button:active{transform:scale(.975)}
+.draft{padding:7px 16px;font-size:14px;text-align:center;background:var(--deep);color:#d9efec}
+
+/* first screen: the building fills it, the giving card floats on top */
+.top{position:relative;height:max(720px,calc(100svh - 36px));max-height:1040px;--card:400px;--gap:20px;background:#cfe3ea}
+.stage{position:absolute;inset:0;overflow:hidden}.view{position:absolute;inset:0;overflow:hidden}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;transition:opacity 1.1s}.stage canvas:active{cursor:grabbing}.stage canvas.wait{opacity:0}
+.fail{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+nav{position:absolute;z-index:3;left:var(--gap);top:var(--gap);display:flex;align-items:center;gap:4px;background:#fff;border-radius:99px;padding:6px 8px 6px 8px;box-shadow:var(--lift);font-size:15px;font-weight:500}
+.brand{display:flex;align-items:center;gap:10px;font-size:18px;padding-right:12px;letter-spacing:0;white-space:nowrap}.brand svg{width:36px;height:36px;border-radius:50%;background:var(--teal)}
+nav a{display:flex;align-items:center;min-height:40px;padding:0 14px;border-radius:99px;text-decoration:none;transition:background-color .3s}nav a:hover{background:var(--aqua)}
+.cap{position:absolute;z-index:2;left:var(--gap);bottom:var(--gap);display:flex;align-items:center;gap:16px;background:#fff;border-radius:var(--r);padding:14px 22px 14px 14px;box-shadow:var(--lift);max-width:min(440px,calc(100% - var(--card) - 3*var(--gap) - 170px))}
+.cap b{display:block;font-size:21px}.cap em{display:block;font-style:normal;font-size:14px;color:#0b7a74;font-weight:600}.cap span{display:block;font-size:15px;color:var(--soft)}
+#play{flex:none;width:56px;height:56px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center}#play:hover{background:#176d73;transform:scale(1.05)}#play svg{width:22px;height:22px;fill:currentColor}
+.tools{position:absolute;z-index:2;right:calc(var(--card) + 2*var(--gap));bottom:var(--gap);display:flex;gap:2px;background:#fff;border-radius:99px;padding:5px;box-shadow:var(--lift)}.tools button{width:44px;height:44px;border-radius:50%;color:var(--teal);display:grid;place-items:center}.tools button:hover{background:var(--aqua)}.tools svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.side{position:absolute;z-index:2;right:var(--gap);top:var(--gap);width:var(--card);max-height:calc(100% - 2*var(--gap));overflow:auto;scrollbar-width:none;background:#fff;border-radius:32px;padding:26px 26px 20px;box-shadow:var(--lift);display:flex;flex-direction:column}.side::-webkit-scrollbar{display:none}.side>*{flex:none}
+h1{font-size:25px;letter-spacing:-.02em}
+.big{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;margin-top:8px}.big .n{font-size:54px;font-variant-numeric:tabular-nums;letter-spacing:-.035em}.big p{color:var(--soft);font-size:16px}
+.bar{position:relative;height:16px;border-radius:99px;background:var(--aqua);overflow:hidden;margin:10px 0 14px}.bar u,.bar i{position:absolute;inset:0 auto 0 0;border-radius:99px;min-width:0}.bar u{width:var(--g,0%);background:#ffd6b8;transition:width .9s var(--ease)}.bar i{width:var(--p,0%);background:linear-gradient(90deg,#1c7d80,#3fb5ad)}
+.next b{display:block;font-size:19px}.next p{color:var(--soft);font-size:15.5px;margin-top:2px}
+.thanks{margin-top:14px;background:var(--aqua);padding:16px 18px;border-radius:22px;font-size:15.5px;animation:pop .7s var(--ease)}.thanks b{display:block;font-size:21px;margin-bottom:3px}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.95)}}
+.pick{margin-top:16px;padding:12px;border-radius:24px;background:var(--foam)}.l{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.adds{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.adds button{position:relative;min-height:46px;border-radius:99px;font-weight:600;background:#fff}.adds button:hover{background:var(--aqua)}.adds button[aria-pressed=true]{background:none;color:#fff}
+.adds i{position:absolute;left:0;top:0;width:calc((100% - 12px)/3);height:calc((100% - 6px)/2);border-radius:99px;background:var(--teal);transition:transform .5s var(--ease),opacity .3s}
+.any{position:relative;margin-top:8px}.any span::before{content:'$';position:absolute;left:18px;top:0;line-height:50px;color:var(--soft)}
+input{font:400 17px Figtree,sans-serif;color:var(--ink)}.any input{width:100%;height:50px;border:1.5px solid transparent;border-radius:99px;padding:0 104px 0 34px;background:#fff}.any input:focus{outline:0;border-color:var(--sea);box-shadow:0 0 0 4px rgb(58 168 161/.18)}
+.any button{position:absolute;right:5px;top:5px;height:40px;padding:0 16px;border-radius:99px;background:var(--aqua);font-weight:600;font-size:15px}.any button:hover{background:var(--water)}.any button:disabled{opacity:.45;cursor:default}
+.does{font-size:15.5px;line-height:1.45;margin:12px 2px 0;min-height:2.9em}
+.fold{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .5s var(--ease),opacity .35s}.fold.on{grid-template-rows:1fr;opacity:1}.fold>button{overflow:hidden;min-height:0}
+.lift{width:100%;text-align:left;font-weight:600;font-size:15.5px;line-height:1.3;color:#6b2f0c}.lift span{display:flex;align-items:center;gap:12px;margin-top:10px;padding:11px 16px 11px 11px;border-radius:20px;background:var(--peach);transition:background-color .3s}.lift:hover span{background:#ffdcc4}.lift svg{flex:none;width:34px;height:34px;padding:8px;border-radius:50%;background:var(--apri);fill:none;stroke:#4a1f06;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.lift:focus-visible{outline-offset:-3px;border-radius:20px}
+.go{width:100%;min-height:58px;margin-top:12px;border-radius:99px;background:linear-gradient(180deg,#ffbd8f,#ff9f63);color:#3a1804;font-weight:600;font-size:19px;box-shadow:0 10px 24px -10px rgb(240 120 50/.75),inset 0 1px 0 rgb(255 255 255/.5)}.go:hover{transform:translateY(-2px);box-shadow:0 16px 30px -10px rgb(240 120 50/.85),inset 0 1px 0 rgb(255 255 255/.5)}.go:active{transform:scale(.985)}.go:disabled{opacity:.6}
+.six{min-height:44px;margin-top:4px;border-radius:99px;font-weight:600;font-size:15.5px;color:#0b6963}.six:hover{background:var(--foam)}
+
+/* the plan: every step is a basin that fills with water as its money comes in */
+.in{max-width:1240px;margin:auto;padding:clamp(64px,9vw,128px) max(20px,4vw)}.lead{text-wrap:pretty;max-width:34em;margin:14px 0 clamp(26px,4vw,48px);font-size:19px;color:var(--soft)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.steps button{position:relative;overflow:hidden;isolation:isolate;width:100%;height:100%;min-height:128px;text-align:left;border-radius:var(--r);background:var(--foam);padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto 1fr auto;gap:2px 14px}.steps button:hover{transform:translateY(-4px);box-shadow:var(--lift)}
+.steps .t{font-weight:600;font-size:18px;line-height:1.25}.steps .c{font-size:22px;font-variant-numeric:tabular-nums}.steps small{grid-column:1/-1;font-size:15px;line-height:1.4;color:#3d5c60}.steps small:last-of-type{align-self:end;font-weight:500;padding-top:12px}
+.steps i{position:absolute;z-index:-1;inset:auto 0 0 0;height:var(--w,0%);background:var(--water)}.steps i::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='10' viewBox='0 0 80 10'%3E%3Cpath d='M0 10V5c10-6 30-6 40 0s30 6 40 0v5z' fill='%23bfe9e3'/%3E%3C/svg%3E") repeat-x;animation:drift 5s linear infinite;opacity:var(--o,0)}@keyframes drift{to{background-position-x:80px}}
+.steps [aria-current] button{box-shadow:inset 0 0 0 2.5px var(--sea)}.steps [aria-current] button:hover{box-shadow:inset 0 0 0 2.5px var(--sea),var(--lift)}
+
+.who{background:var(--peach);border-radius:48px;margin:0 clamp(0px,1.6vw,20px)}.who .in{padding-block:clamp(48px,6vw,84px)}.who .lead{margin-bottom:28px;color:#6a4a38}.who ul{list-style:none;margin:0;padding:6px 26px;background:#fff;border-radius:28px;max-width:720px}.who li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:15px 0;font:600 20px/1.3 Urbanist,Figtree,sans-serif;outline:none}.who li+li{border-top:1px solid #f6e3d5}.who li span{overflow-wrap:anywhere;min-width:0}.who li b{font-weight:700;font-variant-numeric:tabular-nums;color:var(--teal)}.who .anon span{color:#6a4a38}.who .new{animation:pop .9s var(--ease) .5s backwards}.who .new span::after{content:"Thank you";margin-left:10px;padding:3px 11px;border-radius:99px;background:var(--teal);color:#fff;font-size:15px;white-space:nowrap}
+.rest{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin-top:18px;color:#6a4a38}#more{min-height:50px;padding:0 26px;border:0;border-radius:99px;background:#fff;color:var(--teal);font:600 18px/1 Urbanist,Figtree,sans-serif;cursor:pointer}#more[hidden]{display:none}#left:empty{display:none}
+.end{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center;padding-right:0;max-width:none;margin:0;padding-left:max(20px,4vw,calc((100vw - 1240px)/2 + 4vw))}.end img{display:block;width:100%;height:clamp(300px,44vw,620px);object-fit:cover;object-position:38% 60%;border-radius:40px 0 0 40px}.end .lead{margin-bottom:28px}.end .go{width:auto;padding:0 34px;margin:0}
+footer{background:var(--deep);color:#d9efec;border-radius:48px 48px 0 0}footer .in{padding-block:52px calc(52px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between}footer .brand{color:#fff;font-size:22px}footer .brand svg{background:#176d73}footer p{display:flex;flex-wrap:wrap;gap:4px 28px}footer p a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:5px;text-decoration-color:#5f9a9b}footer p a:hover{color:#ffcba8}
+.float{position:fixed;z-index:5;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:auto;margin:0;padding:0 34px;translate:-50% 0;box-shadow:0 14px 40px -8px rgb(80 30 0/.5)}.float.off{opacity:0;transform:translateY(90px);pointer-events:none;visibility:hidden;transition:opacity .3s,transform .5s var(--ease),visibility 0s .4s}
+
+/* the form */
+dialog{width:min(480px,calc(100% - 24px));max-height:calc(100dvh - 24px);border:0;border-radius:32px;padding:28px;color:var(--ink);background:#fff;box-shadow:0 40px 100px -20px rgb(5 40 44/.6);opacity:0;transform:translateY(40px) scale(.98);transition:opacity .35s,transform .5s var(--ease),overlay .5s allow-discrete,display .5s allow-discrete}dialog[open]{opacity:1;transform:none}dialog::backdrop{background:rgb(6 44 48/0);transition:background-color .5s,overlay .5s allow-discrete,display .5s allow-discrete}dialog[open]::backdrop{background:rgb(6 44 48/.55)}
+.rc{border:1.5px solid #cfe3e0;border-radius:22px;padding:22px;font-size:16px;overflow-wrap:anywhere}.rc p{margin:0}.rc .thx{font-weight:600;font-size:1.1em;line-height:1.4}.rc h3{font:600 26px/1.15 Urbanist,Figtree,sans-serif;margin:0 0 8px}.rc dl{margin:16px 0}.rc dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;padding:8px 0;border-top:1px solid #dbe9e7}.rc dt{color:var(--soft)}.rc dd{margin:0;font-weight:600}.rc .sum dd{font-size:22px}.rc .nog{font-weight:600;margin-bottom:6px}.rc .not{background:#ffe7d6;color:#6d2c05;font-weight:600;border-radius:12px;padding:8px 14px;margin-bottom:14px}
+@media print{body>*:not([open]){display:none!important}html,body{background:#fff!important;zoom:1!important}dialog[open]{position:static!important;width:auto!important;max-width:none!important;max-height:none!important;overflow:visible!important;box-shadow:none!important;padding:0!important;margin:0!important;transform:none!important;opacity:1!important}dialog[open]::backdrop{display:none}dialog[open] .noprint{display:none!important}.rc{border:0;padding:0}}
+#tyb,#rcb{display:grid;gap:14px}#tyb .proj{margin:0;font-size:14px;color:var(--soft)}#tyb .n{font-size:56px;color:var(--teal);letter-spacing:-.03em}#tyb ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:16px}#tyb li{padding-left:34px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%230f5257' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10.5l4 4 8-9'/%3E%3C/svg%3E") no-repeat 0 1px/22px}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.thanks button{display:block;margin-top:8px;padding:6px 0;background:none;font-weight:600;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+@starting-style{dialog[open]{opacity:0;transform:translateY(40px) scale(.98)}dialog[open]::backdrop{background:rgb(6 44 48/0)}}
+dialog form,#pay{display:flex;flex-direction:column;gap:14px}dialog h2{font-size:32px;outline:0}dialog label{display:grid;gap:6px;font-weight:600;font-size:15px}
+dialog input:not([type=checkbox],[type=radio]){width:100%;min-height:52px;padding:8px 18px;border:1.5px solid transparent;border-radius:18px;background:var(--foam)}dialog input:not([type=checkbox],[type=radio]):hover{background:#e4f5f2}dialog input:not([type=checkbox],[type=radio]):focus{outline:0;background:#fff;border-color:var(--sea);box-shadow:0 0 0 4px rgb(58 168 161/.18)}::placeholder{color:#5d7a7d}
+dialog small{font-weight:400;font-size:14px;color:var(--soft)}dialog .fold{margin-top:-14px}dialog .go{margin-top:4px}
+dialog .check{display:flex;gap:12px;align-items:center;justify-content:space-between;min-height:44px;font-size:17px;cursor:pointer}.check input{appearance:none;flex:none;order:2;width:52px;height:32px;margin:0;border-radius:99px;background:#bcd3d1;position:relative;cursor:pointer;transition:background-color .3s}.check input::after{content:"";position:absolute;left:4px;top:4px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 5px rgb(0 0 0/.2);transition:transform .4s var(--ease)}.check input:checked{background:var(--teal)}.check input:checked::after{transform:translateX(20px)}
+fieldset{border:0;margin:0;padding:0}legend{font-weight:600;font-size:15px;padding:0;margin-bottom:6px}.how{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:5px;border-radius:99px;background:var(--foam)}.how label{display:grid;place-items:center;text-align:center;min-height:46px;padding:4px 10px;border-radius:99px;font-size:16px;cursor:pointer}.how input{position:absolute;opacity:0;width:1px;height:1px}.how label:has(:checked){background:var(--teal);color:#fff}.how label:has(:disabled){opacity:.45;cursor:default}.how label:has(:focus-visible){outline:3px solid #ff8d4d;outline-offset:2px}
+.to{font-size:14px;line-height:1.4;color:var(--soft);margin:0;text-align:center}.to b{font-weight:600}.six[hidden]+.to{margin-top:12px}footer .recv{flex-basis:100%;display:block;font-size:16px;max-width:70ch}footer .recv+.recv{margin-top:-8px}.note{font-size:15px;color:var(--soft);margin:0}#plant{font-size:15px;color:var(--soft)}#plant:empty{display:none}#plant b{display:block;font:600 24px/1.2 Urbanist,sans-serif;color:var(--ink);margin-bottom:4px}
+.plain{min-height:48px;border-radius:99px;font-weight:600;color:#0b6963}.plain:hover{background:var(--foam)}.err{color:#a3241a;background:#fdeceA;border-radius:16px;padding:10px 16px;font-size:15px}.err:empty{display:none}
+
+#tyt:focus,#tyt:focus-visible{outline:0}
 </style>
-</head>
-<body>
+<style id="mid" media="(min-width:861px) and (max-width:1120px)">.top{--card:360px;--gap:14px}nav a:not(.brand){display:none}.side{padding:22px 20px 16px}h1{font-size:22px}.cap{max-width:calc(100% - var(--card) - 3*var(--gap))}.tools{bottom:auto;top:var(--gap)}</style>
+<style id="phone" media="(max-width:860px)">
+/* The phone version. Everything here is in plain pixels, so it also works when a phone shows the page as if it were a wide screen (see the script below). */
+body{font-size:18px}h2{font-size:36px}
+.draft{font-size:15px;padding:9px 16px}
+.top{height:auto;max-height:none;background:#fff;--gap:12px}
+/* header, picture, caption: stacked, so nothing lies on the picture. The header scrolls away; the picture and its caption stay while an amount is chosen. */
+.stage{position:sticky;inset:auto;top:-60px;z-index:2;display:flex;flex-direction:column;background:#fff;border-radius:0 0 28px 28px;box-shadow:0 14px 30px -18px rgb(10 58 63/.45)}
+nav{position:static;order:-1;flex:none;height:60px;padding:0 10px;border-radius:0;box-shadow:none}nav a:not(.brand){display:none}.brand{font-size:20px}nav a.brand:hover{background:none}.brand svg{width:36px;height:36px}
+.view{position:relative;inset:auto;flex:none;height:clamp(230px,calc(var(--vh,1svh)*40),420px);background:#cfe3ea}
+.cap{position:static;flex:none;gap:12px;min-height:64px;padding:7px 72px 7px 12px;border-radius:0 0 28px 28px;box-shadow:none;max-width:none}.cap b{font-size:18px;line-height:1.2}.cap em{display:none}.cap span{font-size:16px;line-height:1.3}#play{width:48px;height:48px}
+.tools{right:12px;bottom:8px;padding:0;box-shadow:none;background:none}.tools button{width:48px;height:48px;background:var(--foam)}#zin,#zout{display:none!important}
+.side{position:relative;z-index:1;inset:auto;width:auto;max-height:none;overflow:visible;box-shadow:none;border-radius:0;padding:26px 18px 8px;max-width:600px;margin:auto}
+h1{font-size:30px;line-height:1.12}.big{margin-top:14px}.big .n{font-size:64px}.big p{font-size:18px}.bar{height:20px;margin:12px 0 18px}
+.next b{font-size:23px}.next p{font-size:18px;line-height:1.45;margin-top:4px}.thanks{font-size:18px}.thanks b{font-size:25px}
+.pick{margin:22px -6px 0;padding:12px}.adds button{min-height:58px;font-size:20px}.any input{height:60px;font-size:20px;padding:0 112px 0 36px}.any span::before{line-height:60px;font-size:20px}.any button{height:48px;top:6px;right:6px;font-size:17px;padding:0 20px}
+.does{font-size:18px;margin-top:16px}.lift{font-size:18px}.lift span{padding:14px 18px 14px 14px}.lift svg{width:40px;height:40px;padding:10px}
+.go{min-height:66px;font-size:22px;margin-top:16px}.six{font-size:18px;min-height:54px}
+.in{padding:72px 18px}.lead{font-size:19px;margin:12px 0 26px}
+.steps{grid-template-columns:minmax(0,1fr);gap:12px}.steps button{padding:20px;min-height:0;border-radius:24px}.steps .t{font-size:21px}.steps .c{font-size:24px}.steps small{font-size:17px}.steps small:last-of-type:empty{display:none}
+.who{border-radius:36px;margin:0}.who .in{padding-block:52px}.who li{font-size:21px}.who ul{padding:4px 20px}
+.end{grid-template-columns:minmax(0,1fr);gap:28px}.end img{order:-1;border-radius:28px;height:300px}.end .go{width:100%}
+footer{border-radius:36px 36px 0 0}footer .in{padding:44px 18px 120px}footer .brand{font-size:23px}footer p{font-size:18px}
+.float{min-width:220px;min-height:62px}
+dialog{width:100%;max-width:none;max-height:calc(var(--vh,1dvh)*94);margin:auto 0 0;border-radius:30px 30px 0 0;padding:26px 18px calc(22px + env(safe-area-inset-bottom,0px));transform:translateY(100%)}@starting-style{dialog[open]{transform:translateY(100%)}}
+#tyb p,#tyb ul{font-size:18px}#tyb .proj{font-size:16px}.rc{font-size:18px}.two{grid-template-columns:minmax(0,1fr)}dialog form,#pay{gap:18px}dialog h2{font-size:36px}dialog label,legend{font-size:18px}.note{font-size:17px}.to{font-size:16px}dialog input:not([type=checkbox],[type=radio]){min-height:60px;font-size:20px}dialog small{font-size:16px;line-height:1.45}dialog .fold{margin-top:-18px}dialog .check{font-size:20px;min-height:52px}.how label{min-height:56px;font-size:18px}#plant{font-size:17px}#plant b{font-size:28px}.plain{min-height:56px;font-size:18px}.err{font-size:17px}
+.adds,.any,.go{scroll-margin-top:calc(var(--vh,1svh)*50 + 10px)}
+</style>
+<style>@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>
+/* Some phone apps show a page as if the screen were wide, and shrink it until nothing can be read. This notices that and gives the phone version at its true size. */
+(() => {
+  const root = document.documentElement, $ = i => document.getElementById(i), touch = matchMedia('(pointer: coarse)').matches || navigator.maxTouchPoints > 0;
+  const fit = () => {
+    const a = Math.min(screen.width, screen.height), b = Math.max(screen.width, screen.height), w = innerWidth, h = innerHeight, real = h > w ? a : b, k = touch && a > 0 && a <= 500 && w > real * 1.2 ? w / real : 1;
+    root.style.zoom = k > 1 ? k : ''; if (k > 1) root.style.setProperty('--vh', h / k / 100 + 'px'); else root.style.removeProperty('--vh');
+    $('phone').media = k > 1 ? 'all' : '(max-width:860px)'; $('mid').media = k > 1 ? 'not all' : '(min-width:861px) and (max-width:1120px)';
+  };
+  fit(); addEventListener('resize', fit);
+})();
+</script></head><body>
+<p class="draft" id="draft" hidden>Practice only. Payments are pretend, and nothing you type is saved or sent.</p>
 <main>
-  <p class="hebrew" lang="he" dir="rtl">מקוה כלים</p>
-  <h1>Kingston Keilim Mikvah</h1>
-  <hr class="rule" aria-hidden="true">
-  <svg class="wave" viewBox="0 0 180 28" aria-hidden="true" focusable="false"><path d="M2 10 C 17 2, 32 18, 47 10 S 77 2, 92 10 S 122 18, 137 10 S 167 2, 178 10" /><path d="M2 22 C 17 14, 32 28, 47 22 S 77 14, 92 22 S 122 28, 137 22 S 167 14, 178 22" opacity="0.55" /></svg>
-  <p class="coming">Details coming soon</p>
-  <p class="contact">Questions: <a href="mailto:info@kingstonkeilim.org">info@kingstonkeilim.org</a></p>
-  <footer>Kingston, PA</footer>
+<div class="top" id="top">
+  <div class="stage"><div class="view"><canvas id="view" class="wait" role="img" aria-label="3D model of the keilim mikvah at this stage of building"></canvas></div>
+    <nav aria-label="Page"><a class="brand" href="#top" style="padding-left:0"><svg viewBox="0 0 64 64" fill="none" stroke="#ffb98a" stroke-width="4.5" stroke-linecap="round" aria-hidden="true"><path d="M17 27c5-6 10 6 15 0s10 6 15 0M17 39c5-6 10 6 15 0s10 6 15 0"/></svg>Kingston Keilim Mikvah</a><a href="#plan">The plan</a><a href="#donors">Donors</a><a href="#finished">The finished mikvah</a></nav>
+    <div class="cap"><button id="play" aria-label="Play the whole build"></button><div aria-live="polite"><em id="nowk"></em><b id="nowt">Loading the model</b><span id="nowd"></span></div></div>
+    <div class="tools"><button id="zin" aria-label="Closer"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button><button id="zout" aria-label="Farther"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button><button id="back" aria-label="Back to the best view" title="Back to the best view"><svg viewBox="0 0 20 20"><path d="M4 10a6 6 0 1 1 2 4.5M4 16v-4h4"/></svg></button></div>
+  </div>
+  <div class="side">
+    <h1>How far can you help us get?</h1>
+    <div class="big"><div class="n" id="amt">$0</div><p id="of">raised of $60,000</p></div>
+    <div class="bar" id="bar" role="progressbar" aria-label="Raised so far" aria-valuemin="0"><u></u><i></i></div>
+    <div class="next"><b id="nxt"></b><p id="nxd"></p></div>
+    <div class="thanks" id="thanks" role="status" hidden><b id="tht"></b><span id="thd"></span><button type="button" id="thr" hidden>See your receipt</button></div>
+    <div class="pick"><span class="l" id="choose">Choose your gift</span><div class="adds" id="adds" role="group" aria-labelledby="choose"></div>
+      <form class="any" id="anyf"><span><input id="any" inputmode="decimal" autocomplete="off" maxlength="12" placeholder="Any amount" aria-label="Or type any amount in dollars"></span><button id="see">See it</button></form></div>
+    <p class="does" id="does" aria-live="polite"></p>
+    <div class="fold"><button class="lift" id="lift" disabled><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V4M5 9l5-5 5 5"/></svg><b></b></span></button></div>
+    <button class="go" id="give">Give</button>
+    <button class="six" id="six" hidden></button>
+    <p class="to">Secure payment through Stripe. Your gift goes to the <b>Kingston Keilim Mikvah</b>, a project of <span data-np></span>.</p>
+  </div>
+</div>
+<section class="in" id="plan"><h2>Watch each part fill up</h2><p class="lead">Every part of the mikvah fills with water as its money comes in. Choose one to see it being built.</p><ol class="steps" id="steps"></ol></section>
+<section class="who" id="donors"><div class="in"><h2>Thank you</h2><p class="lead" id="whol"></p><ul id="names"></ul><div class="rest"><button type="button" id="more" hidden></button><span id="left" aria-live="polite"></span></div></div></section>
+<section class="in end" id="finished"><div><h2>What it all leads to</h2><p class="lead">Pull up, open the window, toivel, and go home. This is the picture of the finished mikvah.</p><button class="go" id="give2">Help build it</button></div><img src="finished.jpg" width="1500" height="1050" loading="lazy" alt="The finished keilim mikvah in the evening, with a teal awning and two lit windows"></section>
 </main>
-</body>
-</html>
+<footer><div class="in"><span class="brand"><svg viewBox="0 0 64 64" fill="none" stroke="#ffb98a" stroke-width="4.5" stroke-linecap="round" aria-hidden="true"><path d="M17 27c5-6 10 6 15 0s10 6 15 0M17 39c5-6 10 6 15 0s10 6 15 0"/></svg>Kingston Keilim Mikvah</span><p><a href="mailto:info@kingstonkeilim.org">info@kingstonkeilim.org</a><a href="gift.html">About your gift</a><a href="privacy.html">Privacy</a></p><p class="recv">A project of <span data-np></span>, the nonprofit that receives the gifts. <span data-ad></span>.</p><p class="recv" data-pu></p></div></footer>
+<button class="go float off" id="give3">Give</button>
+<dialog id="dlg" aria-labelledby="dt">
+<form id="form" novalidate><h2 id="dt" tabindex="-1">Your gift</h2>
+<label for="amount">Amount in dollars<input id="amount" inputmode="decimal" autocomplete="off"></label>
+<div class="fold"><button type="button" class="lift" id="lift2" disabled><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V4M5 9l5-5 5 5"/></svg><b></b></span></button></div>
+<fieldset><legend>How would you like to pay?</legend><div class="how"><label for="once"><input type="radio" name="how" id="once" checked>All at once</label><label for="six6"><input type="radio" name="how" id="six6">Over 6 months</label></div></fieldset>
+<p id="plant" aria-live="polite"></p>
+<label for="receipt">Your name, for the receipt<input id="receipt" autocomplete="name" maxlength="100"><small>Private. Only the people who run the campaign see it.</small></label>
+<label for="email">Your email, for the receipt<input id="email" type="email" autocomplete="email" maxlength="200"></label>
+<label class="check" for="hide"><input type="checkbox" id="hide">Give anonymously</label>
+<p class="note">The thank-you list on this page shows the amount of every gift. An anonymous gift appears as “Anonymous”.</p>
+<label for="display" id="displ">Name to show on this page<input id="display" autocomplete="off" maxlength="60" placeholder="For example: The Klein family"></label>
+<p class="note" data-pu></p>
+<p class="err" id="err" role="alert"></p>
+<button class="go" id="go">Continue to payment</button><button type="button" class="plain" id="no">Not now</button>
+<small>Your card number and billing address go on Stripe's secure page, which opens next. This page never sees your card. Your gift goes to the Kingston Keilim Mikvah, a project of <span data-np></span>, the nonprofit that receives it. <a href="gift.html">About your gift</a>, <a href="privacy.html">Privacy</a></small></form>
+<div id="pay" hidden><h2>Pretend payment</h2><p id="payt"></p><button class="go" id="yes">Pretend it was approved</button><button class="plain" id="dec">Pretend it was declined</button></div>
+</dialog>
+<dialog id="ty" aria-labelledby="tyt">
+<div id="tyb"><h2 id="tyt" tabindex="-1"></h2><div class="n" id="tya"></div><p id="tyd"></p><ul id="tyl"></ul><p class="proj"><b>Kingston Keilim Mikvah</b>, a project of <span data-np></span></p>
+<button class="go" id="tygo">See the building move</button><div class="two"><button class="plain" id="tyr">See your receipt</button><button class="plain" id="tys">Share this page</button></div><small id="tyn" role="status"></small></div>
+<div id="rcb" hidden><div id="rcx"></div><button class="go noprint" id="rcp">Print or save as PDF</button><button class="plain noprint" id="rcc">Back</button></div>
+</dialog>
+<script src="config.js"></script><script>for (const e of document.querySelectorAll('[data-np]')) e.textContent = NONPROFIT; for (const e of document.querySelectorAll('[data-ad]')) e.textContent = ADDRESS; for (const e of document.querySelectorAll('[data-pu]')) e.textContent = PURPOSE;</script><script src="three.min.js"></script><script src="OrbitControls.js"></script><script src="model.js"></script>
+<script>
+{
+/* Change the plan here: cost, title, what the donor reads. help = the words after "Help us". The costs add up to the goal.
+   m = the small moments inside a step: [share of the step's cost, what has happened]. The shares match what model.js shows, so change them together. */
+const STEPS = [
+  {cost: 5000, t: 'Drawings and permits', pays: 'the drawings and permits', help: 'finish the drawings and permits', d: 'The plans are made, ready for the permits.',
+   m: [[.03, 'A table goes up'], [.08, 'The front blueprint is unrolled'], [.12, 'The pool blueprint is unrolled'], [.15, 'The tools are ready'], [.22, 'The opening is drawn on the wall'], [.28, 'The left window is drawn'], [.34, 'The right window is drawn'], [.42, 'The door is drawn'], [.5, 'The pool is drawn'], [.55, 'The water line is drawn'], [.62, 'The awning is drawn'], [.67, 'The poster board is up'], [.72, 'The color picture is up'], [.755, 'The side blueprint is up'], [.79, 'The plans are on the board'], [.825, 'The forms are on the board'], [.86, 'The two tablets are drawn'], [.895, 'The stone plates are drawn'], [.93, 'The table blueprints are checked'], [.965, 'The board is checked'], [1, 'The permits are covered']]},
+  {cost: 5000, t: 'The mikvah specialist', pays: 'the mikvah specialist', help: 'bring in the mikvah specialist', d: 'Now we know exactly where the pool goes.',
+   m: [[.035, 'The specialist arrives'], [.07, 'The first cone is out'], [.16, 'The area is closed off'], [.2, 'The measuring tool is set up'], [.225, 'The laser is on'], [.33, 'The left edge is marked'], [.44, 'The top edge is marked'], [.53, 'The right edge is marked'], [.62, 'The wall to remove is marked'], [.69, 'The water height is marked'], [.735, 'A small pool model is ready'], [.77, 'The stakes arrive'], [.87, 'The stakes are in the ground'], [.95, 'The string goes around'], [1, 'The place to dig is marked']]},
+  {cost: 3500, t: 'Opening the wall', pays: 'opening the wall', help: 'open the wall', d: 'The roof is held up and the old wall comes out.',
+   m: [[.03, 'The steel supports arrive'], [.08, 'The support beam arrives'], [.18, 'The steel supports stand up'], [.24, 'The support beam goes up'], [.31, 'The dumpster arrives'], [.36, 'The saw starts to cut'], [.55, 'The cut is finished'], [.68, 'The first pieces come out'], [.8, 'Half the wall is out'], [1, 'The wall is open']]},
+  {cost: 2500, t: 'Digging', pays: 'the digging', help: 'dig the pit', d: 'The ground in front is cut away so you can see the pit.', sec: 10,
+   m: [[.01, 'The excavator arrives'], [.25, 'The first quarter is dug'], [.5, 'Half the pit is dug'], [.75, 'Three quarters are dug'], [1, 'The pit is ready']]},
+  {cost: 900, t: 'Rebar', pays: 'the rebar', help: 'put in the rebar', d: 'Steel bars make the concrete strong.',
+   m: [[.02, 'The steel bars arrive'], [.12, 'The crushed stone is spread'], [.35, 'The bottom bars are down'], [.65, 'The upright bars are standing'], [1, 'The steel cage is tied together']]},
+  {cost: 1200, t: 'Forms', pays: 'the forms', help: 'build the forms', d: 'Wooden molds hold the concrete in shape.',
+   m: [[.03, 'The wood arrives'], [.55, 'The front form is standing'], [.88, 'The outside forms are closed'], [1, 'The forms are ready']]},
+  {cost: 12000, t: 'The concrete pour', pays: 'the concrete pour', help: 'pour the concrete', d: 'The truck, the crew and the specialist pour the pit and the pool in one shot.', sec: 11,
+   m: [[.02, 'The concrete truck arrives'], [.22, 'The bottom of the pit is poured'], [.5, 'The lower walls are poured'], [.56, 'The ledges for the plates are in'], [.72, 'The upper walls are halfway up'], [.88, 'The upper walls are poured'], [.96, 'The raised rain canal is poured'], [1, 'The concrete is done']]},
+  {cost: 1800, t: 'Window header and wood frame', pays: 'the window frame', help: 'frame the windows', d: 'One long wood header carries the wall above the windows.',
+   m: [[.03, 'The lumber arrives'], [.08, 'The long header arrives'], [.16, 'The bottom plate is in'], [.37, 'Half the posts are standing'], [.54, 'All the posts are standing'], [.66, 'The header goes up'], [.86, 'The supports come down'], [1, 'The frame is closed']]},
+  {cost: 2100, t: 'Waterproofing and strong stucco', pays: 'the waterproofing and stucco', help: 'seal the wall and put on the stucco', d: 'Extra strong at the bottom, where people stand.',
+   m: [[.03, 'The waterproofing arrives'], [.23, 'Half the pool wall is sealed'], [.38, 'The pool wall is sealed'], [.44, 'The scaffold goes up'], [.73, 'Half the stucco is on'], [1, 'The stucco is finished']]},
+  {cost: 2700, t: 'Roof and gutters', pays: 'the roof and gutters', help: 'finish the roof', d: 'Rain runs from the roof through plain pipes into the lower pool.', sec: 10,
+   m: [[.03, 'The shingles arrive'], [.11, 'The first row of shingles is on'], [.32, 'Half the roof has new shingles'], [.55, 'The new shingles are on'], [.62, 'The pipe gutter goes up'], [.7, 'The rain pipe goes up'], [.75, 'The slanted pipe joins the gutter'], [.79, 'Rain runs along the canal'], [1, 'Rainwater fills the lower pool']]},
+  {cost: 4000, t: 'Windows and sills', pays: 'the windows', help: 'put in the windows', d: 'Two windows sit right on the edge of the pool.',
+   m: [[.05, 'The first window arrives'], [.13, 'The second window arrives'], [.28, 'The sills arrive'], [.4, 'The left window goes in'], [.55, 'The left sill goes in'], [.76, 'The right window goes in'], [1, 'The right sill goes in']]},
+  {cost: 4500, t: 'Middle wall and steel door', pays: 'the middle wall and door', help: 'finish the room and hang the door', d: 'The mikvah gets its own room and its own door.',
+   m: [[.02, 'The lumber arrives'], [.31, 'The middle wall is framed'], [.46, 'The middle wall is closed'], [.57, 'The door opening is cut'], [.65, 'The steel door arrives'], [.8, 'The door goes in'], [1, 'The keypad is connected']]},
+  {cost: 3300, t: 'Electricity, lights and air', pays: 'the electricity and lights', help: 'turn on the lights', d: 'The lights go on, inside and outside.',
+   m: [[.04, 'The cable arrives'], [.25, 'The electric panel is in'], [.4, 'The wires are ready'], [.5, 'The inside lights go on'], [.7, 'The front lights go on'], [.9, 'The side lights go on'], [1, 'The air unit is in']]},
+  {cost: 2700, t: 'Water and heating', pays: 'the water and heating', help: 'fill the pool', d: 'The pool fills, and stays warm enough all winter.', sec: 10,
+   m: [[.05, 'The water tank arrives'], [.11, 'The heater arrives'], [.34, 'The pipes are connected'], [.38, 'The granite plates arrive'], [.5, 'The first plate is in'], [.6, 'The second plate is in'], [.69, 'The plate with two holes is in'], [.86, 'The pool is half full'], [.97, 'The pool is full'], [1, 'The basket is ready']]},
+  {cost: 1500, t: 'Floor and inside finishing', pays: 'the floor and inside finishing', help: 'finish the inside', d: 'Clean walls and a floor that is easy to wash.',
+   m: [[.02, 'The floor coating arrives'], [.28, 'Half the floor is coated'], [.5, 'The floor is finished'], [.77, 'The walls are half done'], [1, 'The inside is finished']]},
+  {cost: 2200, t: 'Card readers and tablets', pays: 'the card readers and tablets', help: 'set up the card readers and tablets', d: 'One beside each window.',
+   m: [[.08, 'The left plate is up'], [.16, 'The left wires are pulled'], [.3, 'The left tablet is on'], [.46, 'The left card reader is on'], [.58, 'The right wires are pulled'], [.72, 'The right tablet is on'], [1, 'The right card reader is on']]},
+  {cost: 2750, t: 'The awning', pays: 'the awning', help: 'put up the awning', d: 'Now everyone knows what it is.',
+   m: [[.06, 'The awning frame arrives'], [.16, 'The fabric arrives'], [.34, 'The frame goes up'], [.5, 'The fabric is lifted into place'], [.95, 'The awning is open'], [1, 'The name is on the awning']]},
+  {cost: 2350, t: 'Bollards, paving and parking', pays: 'the paving and parking', help: 'finish the paving and parking', d: 'A safe place to stand and a place to park.',
+   m: [[.02, 'The roller arrives'], [.2, 'Half the paving is down'], [.4, 'The paving is finished'], [.44, 'The bollards arrive'], [.52, 'The first bollard stands'], [.6, 'The second bollard stands'], [.85, 'The parking lines are painted'], [1, 'The parking sign is up']]}
+];
+const MONTHS = 6, MIN_PLAN = 60;                    // paying monthly: how many payments, and the smallest gift for it
+const GIFTS = [54, 180, 360, 1800, 3600, 5000];    // the amounts on the buttons
+const $ = id => document.getElementById(id), GOAL = STEPS.reduce((s, x) => s + x.cost, 0), PRACTICE = !SERVICE;
+const money = n => '$' + n.toLocaleString('en-US', {minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2});
+let c = 0; for (const s of STEPS) { s.from = c; c += s.cost; s.to = c; }
+$('of').textContent = 'raised of ' + money(GOAL); $('draft').hidden = !PRACTICE; $('bar').setAttribute('aria-valuemax', GOAL);
+$('steps').innerHTML = STEPS.map((s, i) => `<li><button data-i="${i}"><span class="t">${s.t}</span><span class="c">${money(s.cost)}</span><small>${s.d}</small><small></small><i></i></button></li>`).join('');
+$('adds').innerHTML = '<i></i>' + GIFTS.map(g => `<button data-g="${g}" aria-pressed="false">${money(g)}</button>`).join('');
+const rows = [...document.querySelectorAll('#steps li')], still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* Small movements: words fade over, and the marker slides to the chosen amount. */
+const swap = (e, t) => { if (e.textContent === t) return; e.textContent = t; if (!still && e.animate) e.animate([{opacity: 0, transform: 'translateY(7px)'}, {opacity: 1, transform: 'none'}], {duration: 380, easing: 'cubic-bezier(.22,.9,.3,1)'}); };
+function mark() { const n = GIFTS.indexOf(gift), i = $('adds').firstChild; i.style.opacity = n < 0 ? 0 : 1; if (n >= 0) i.style.transform = `translate(calc(${n % 3} * (100% + 6px)),calc(${Math.floor(n / 3)} * (100% + 6px)))`; }
+const PLAY = {go: ['Play the whole build', 'M6 3.5v13l11-6.5z'], stop: ['Stop', 'M5 5h10v10H5z'], home: ['Back to where we are now', 'M8.5 3 2 9.5 8.5 16v-4.3H18V7.3H8.5z']}; let face = '';
+
+/* real = the confirmed total. shown = where the 3D model stands. preview = the visitor is watching a step, not the real total. */
+let model = null, real = 0, ready = false, shown = 0, preview = false, playing = false, end = 0, raf = 0, last = 0, stepNow = -1, gift = 180, names = [], mine = '', busy = false, trial = 0, pace = 0, held = false;   // held = the building waits behind the thank-you page. trial = the gift being previewed, pace = its slowest dollars per second
+const cents = n => Math.round(n * 100) / 100, monthly = a => Math.ceil(cents(a) / MONTHS - 1e-9), at = a => Math.max(0, STEPS.findIndex(s => a <= s.to)), top = () => Math.min(real, GOAL);
+
+function paint() {
+  const m = STEPS[at(shown)], k = at(shown), v = preview || shown >= top() ? real : Math.floor(shown), i = v >= GOAL ? STEPS.length - 1 : at(v), s = STEPS[i], full = v >= GOAL, done = v >= s.to, n = done ? STEPS[i + 1] : s;
+  $('amt').textContent = ready ? money(v) : '…'; $('bar').style.setProperty('--p', Math.min(100, v / GOAL * 100) + '%'); $('bar').setAttribute('aria-valuenow', Math.min(GOAL, v)); $('bar').setAttribute('aria-valuetext', money(v) + ' of ' + money(GOAL));
+  rows.forEach((r, j) => { const q = STEPS[j]; const w = Math.max(0, Math.min(1, (v - q.from) / q.cost)), i = r.querySelector('i'); if (i.w !== w) { i.w = w; i.style.setProperty('--w', w * 100 + '%'); i.style.setProperty('--o', w > 0 && w < 1 ? 1 : 0); const z = r.querySelector('small:last-of-type'), t = w === 1 ? 'Paid for' : w > 0 ? money(Math.ceil(q.to - v)) + ' to go' : ''; if (z.textContent !== t) z.textContent = t; } });
+  const label = !preview ? 'Where we are now' : trial ? 'With your ' + money(trial) : 'Preview'; $('bar').style.setProperty('--g', trial && preview ? Math.min(100, (real + trial) / GOAL * 100) + '%' : '0%'); if ($('nowk').textContent !== label) $('nowk').textContent = label;
+  if (k !== stepNow) { stepNow = k; rows.forEach((r, j) => j === k ? r.setAttribute('aria-current', 'step') : r.removeAttribute('aria-current')); swap($('nowt'), m.t); }
+  const seen = m.m.filter(q => shown >= Math.round(m.from + q[0] * m.cost)).pop(), said = seen ? seen[1] : 'Getting started'; swap($('nowd'), said);
+  const nx = full ? 'The mikvah is paid for' : v > n.from ? 'Get us to the next step' : 'Help us start the next step'; swap($('nxt'), nx);
+  $('nxd').textContent = full ? 'Every part is covered. Thank you.' : `Help us ${n.help}. ${money(cents(n.to - Math.max(v, n.from)))} ${v > n.from ? 'more ' : ''}covers it.`;
+  const f = playing ? 'stop' : preview ? 'home' : 'go'; if (f !== face) { face = f; $('play').innerHTML = `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="${PLAY[f][1]}"/></svg>`; $('play').title = PLAY[f][0]; $('play').setAttribute('aria-label', PLAY[f][0]); }
+  if (model) model.set(shown);
+}
+function run(now) {
+  const dt = Math.min(.05, (now - last) / 1000); last = now;
+  if (playing) { const s = STEPS[Math.max(0, STEPS.findIndex(x => shown < x.to))]; shown = Math.min(end, shown + dt * Math.min(s.cost / Math.max(s.sec || 2.6, s.m.length * .75), pace || Infinity)); if (shown >= end) playing = false; }
+  else if (!preview && !held) { const d = top() - shown; shown = still || Math.abs(d) < 3 ? top() : shown + Math.sign(d) * Math.min(Math.abs(d), Math.max(Math.abs(d) * 1.6, 160) * dt); }
+  paint(); raf = playing || (!preview && !held && shown !== top()) ? requestAnimationFrame(run) : 0;
+}
+function kick() { if (!raf) { last = performance.now(); raf = requestAnimationFrame(run); } }
+function goLive() { playing = preview = false; trial = 0; kick(); }
+function watch(from, until) { preview = playing = true; trial = pace = 0; shown = from; end = until; kick(); }
+/* Plays the building from the real total to where the chosen gift would bring it. Nothing is counted. */
+function tryGift() {
+  if (!ready || !gift || real >= GOAL) return;
+  const to = Math.min(GOAL, real + gift); watch(top(), to); trial = gift; pace = Math.max((to - top()) / 3, 1);
+  if (still) shown = to;
+}
+
+/* Every gift on its own line with its amount, the latest first. More lines open ten at a time. */
+const PAGE = 10; let open10 = PAGE;
+function drawNames(fresh) {
+  $('whol').textContent = names.length ? 'Thank you to everyone who is building the mikvah. Every gift counts.' : 'Your gift can be the first one here.';
+  $('names').replaceChildren(...names.slice(0, open10).map(g => {
+    const li = document.createElement('li'), n = document.createElement('span'), a = document.createElement('b');
+    n.textContent = g.n || 'Anonymous'; a.textContent = money(g.a); if (!g.n) li.className = 'anon';
+    if (fresh && g.n === fresh) { li.classList.add('new'); fresh = ''; }
+    li.append(n, a); return li;
+  }));
+  const left = names.length - open10; $('names').hidden = !names.length;
+  $('more').hidden = left <= 0; $('more').textContent = 'Show ' + Math.min(PAGE, left) + ' more'; $('left').textContent = names.length > PAGE ? 'Showing ' + Math.min(open10, names.length) + ' of ' + names.length + ' gifts' : '';
+}
+$('more').addEventListener('click', () => { const from = open10; open10 += PAGE; drawNames(); const li = $('names').children[from]; li.tabIndex = -1; li.focus({preventScroll: true}); });
+function news(j) {                             // a new total and list of names
+  const grew = ready && j.raised > real, same = JSON.stringify(j.donors) === JSON.stringify(names); real = j.raised; names = j.donors;
+  if (!same || !ready) drawNames(mine); 
+  if (!ready) { ready = true; shown = back ? Math.max(0, top() - back) : top(); back = 0; }
+  if (grew && preview && !playing) { preview = false; trial = 0; }
+  kick(); does();
+}
+
+/* What a chosen gift would pay for, counted from the real total. */
+function does() {
+  document.querySelectorAll('[data-g]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.g === gift)); mark(); $('see').disabled = !gift || real >= GOAL;
+  $('give').textContent = gift ? 'Give ' + money(gift) : 'Give'; $('give3').textContent = $('give').textContent;
+  const up = lift(gift); showLift($('lift'), up); $('six').hidden = gift < MIN_PLAN || gift > 10000; $('six').textContent = `Or give ${money(monthly(gift))} a month for ${MONTHS} months`;
+  if (!ready) { $('does').textContent = ''; return; }
+  if (real >= GOAL) { $('does').textContent = 'The goal is reached. Extra gifts help keep the mikvah running.'; return; }
+  if (!gift) { $('does').textContent = `Every amount moves the building. Help us ${STEPS.find(s => s.to > real).help}.`; return; }
+  swap($('does'), cheer(gift));
+}
+const list = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a.at(-1) : a[0];
+/* Where a gift lands: the steps it finishes, the step it stops in, and what is still missing there. A few cents over a step do not count as starting the next one. */
+function lands(g) { const to = cents(real + g), fin = STEPS.filter(s => s.to > real && s.to <= to), s = STEPS.find(s => s.to > to); return {to, fin, s, gap: s ? cents(s.to - to) : 0}; }
+/* Offers to round up when little is missing for the step: at most 40% of the gift. Always the donor's own choice. */
+function lift(g) {
+  if (!g || !ready || real >= GOAL) return null; const {s, gap, to} = lands(g); if (!s || to - s.from < 1 && s.from >= real || gap > g * .4) return null;
+  const sum = Math.ceil(g + gap); return sum > 10000 && g <= 10000 ? null : {sum, s};
+}
+function showLift(b, up) { b.disabled = !up; b.parentNode.classList.toggle('on', !!up); if (up) { b.querySelector('b').textContent = `Round it up to ${money(up.sum)} and help us ${up.s.help}`; b.value = up.sum; } }
+function cheer(g) {
+  const {to, fin, s, gap} = lands(g), mine = `Your ${money(g)} `; if (!s) return mine + 'would finish the whole mikvah. Thank you!';
+  const did = fin.length > 3 ? `covers the next ${fin.length} steps, all the way to "${fin.at(-1).t}".` : fin.length ? `helps us ${list(fin.map(x => x.help))}.` : 'gets us closer to the next step.';
+  const n = Math.ceil(gap / g), fresh = to - s.from < 1, more = lift(g) ? fin.length ? `Only ${money(gap)} more and we can finish the step after that too.` : `Only ${money(gap)} more and this step is finished.` : fresh ? `Next, we ${s.help}.` : n === 1 ? `One more gift like this and we can ${s.help}.` : n <= 300 ? `${n} more gifts like this and we can ${s.help}.` : `Every dollar helps us ${s.help}.`;
+  return mine + did + ' ' + more;
+}
+
+/* The form */
+const say = t => { $('err').textContent = t; }, num = () => Number($('amount').value.replace(/[$,\s]/g, ''));
+/* Paying over 6 months: whole dollars each month, the first one today. */
+const plan = () => $('six6').checked && !$('six6').disabled;
+function terms() {
+  const a = num(), ok = a >= MIN_PLAN && a <= 10000, m = monthly(a); $('six6').disabled = !ok; if (!ok) $('once').checked = true;
+  showLift($('lift2'), a >= 1 && a < 1e7 ? lift(a) : null);
+  const d = new Date(), e = new Date(d.getFullYear(), d.getMonth() + MONTHS, 0), last = new Date(d.getFullYear(), d.getMonth() + MONTHS - 1, Math.min(d.getDate(), e.getDate()));
+  const big = plan() ? `${money(m)} a month` : ''; $('plant').textContent = plan() ? `The first payment is today. ${MONTHS} payments, ${money(m * MONTHS)} in all${m * MONTHS > a ? ', rounded up to whole dollars' : ''}. The last one is on ${last.toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'})}, and then it stops by itself. The building moves forward by the full ${money(m * MONTHS)} today.` : ok || !(a > 0) ? '' : a < MIN_PLAN ? `Paying over ${MONTHS} months is possible from ${money(MIN_PLAN)}.` : '';
+  if (big) { const e = document.createElement('b'); e.textContent = big; $('plant').prepend(e); }
+}
+const hidden = () => { $('displ').hidden = $('hide').checked; };
+function openForm(six) { clearTimeout(wait); $('dlg').scrollTop = 0; $('form').hidden = false; $('pay').hidden = true; $('amount').value = gift || ''; $('six6').disabled = false; $(six === true ? 'six6' : 'once').checked = true; say(''); hidden(); terms(); $('dlg').showModal(); (matchMedia('(pointer: coarse)').matches ? $('dt') : gift ? $('receipt') : $('amount')).focus(); }
+function check() {
+  const a = num(), b = {amount: a, receipt: $('receipt').value.trim(), email: $('email').value.trim(), shown: $('hide').checked ? 'anon' : 'name', display: $('hide').checked ? '' : $('display').value.trim()};
+  const bad = !(Math.round(a * 100) >= 100) ? ['amount', 'Please enter an amount of $1 or more.'] : a > 10000 ? ['amount', 'For a gift above $10,000, please email info@kingstonkeilim.org so we can arrange it with you.'] : !b.receipt ? ['receipt', 'Please enter your name for the receipt.'] : !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(b.email) ? ['email', 'Please check your email address.'] : b.shown === 'name' && !b.display ? ['display', 'Please enter the name to show, or choose to give anonymously.'] : null;
+  if (bad) { say(bad[1]); $(bad[0]).focus(); return null; }
+  b.amount = cents(a); b.months = plan() ? MONTHS : 1; b.now = plan() ? monthly(a) : b.amount;
+  return b;
+}
+function thank(amount, state, months) {
+  $('thanks').hidden = false; $('tht').textContent = state === 'wait' ? 'Checking with Stripe' : state === 'slow' ? 'Your payment is still being confirmed' : state === 'stopped' ? 'No payment was made' : 'Thank you for ' + money(amount);
+  $('thd').textContent = state === 'wait' ? 'This takes a few seconds.' : state === 'slow' ? 'The total updates by itself once Stripe confirms it. Please do not pay twice.' : state === 'stopped' ? 'You can try again whenever you like.' : months > 1 ? `Your first of ${months} monthly payments, ${money(amount / months)}, went through. The full ${money(amount)} is counted, and the building just moved forward.` : 'It is counted, and the building just moved forward.';
+}
+function receipt(r) {
+  const el = (t, x, c) => { const e = document.createElement(t); if (x) e.textContent = x; if (c) e.className = c; return e; }, day = d => new Date(d).toLocaleDateString('en-US', {timeZone: 'America/New_York', month: 'long', day: 'numeric', year: 'numeric'});
+  const usd = c => '$' + (c / 100).toLocaleString('en-US', {minimumFractionDigits: 2}), sum = r.lines.reduce((s, l) => s + l.c, 0), dl = el('dl'), row = (a, b, c) => { const d = el('div', '', c); d.append(el('dt', a), el('dd', b)); dl.append(d); };
+  const box = el('div', '', 'rc'); if (r.practice) box.append(el('p', 'Practice only. This is not a real receipt.', 'not'));
+  box.append(el('h3', 'Donation receipt'), el('p', `Thank you for your donation to the Kingston Keilim Mikvah, a project of ${r.org.replace(/,? Inc\.?$/, '')}.`, 'thx')); row('Received by', r.org + ', a nonprofit, ' + r.address); if (r.ein) row('Tax number (EIN)', r.ein); row('Received from', r.name);
+  if (r.lines.length > 1) r.lines.forEach((l, i) => row('Payment ' + (i + 1) + ', ' + day(l.d), usd(l.c))); else row('Date', day(r.lines[0].d));
+  row('Given by', r.how); row('For', 'The building of the Kingston keilim mikvah'); row('Receipt number', r.no); row(r.lines.length > 1 ? 'Total received' : 'Amount', usd(sum), 'sum');
+  box.append(dl, el('p', 'No goods or services were given in exchange for this gift.', 'nog'), el('p', 'Please keep this receipt with your tax papers.')); return box;
+}
+/* The thank-you page. It opens only after Stripe has confirmed the payment; the building moves when the donor closes it. */
+let paper = null;
+function thankPage(amount, months, first, r) {
+  paper = r && r.lines.length && r.lines.some(l => l.c > 0) ? r : null; const now = real, was = cents(now - amount), fin = STEPS.filter(s => s.to > was && s.to <= now), on = STEPS.find(s => s.to > now);
+  $('tyt').textContent = 'Thank you' + (r && r.name ? ', ' + r.name : ''); $('tya').textContent = money(amount);
+  $('tyd').textContent = !on ? 'The whole mikvah is now paid for. Your gift covered the last of the cost.' : fin.length > 3 ? `Your gift helped cover the cost of ${fin.length} steps, all the way to "${fin.at(-1).t}". The next cost to cover is ${on.pays}.` : fin.length ? `Your gift helped cover the cost of ${fin.map(s => s.pays).join(', ').replace(/, (?=[^,]*$)/, ', and ')}. The next cost to cover is ${on.pays}.` : `Your gift goes toward the cost of ${on.pays}.`;
+  const say = [months > 1 ? `Your first of ${months} monthly payments, ${money(first)}, went through. The next ones come off your card once a month and stop by themselves after the last one.` : 'Your payment went through.'];
+  say.push(PRACTICE ? 'On the real page, a receipt also goes to your email.' : r && r.practice ? 'Stripe is in practice mode, so no receipt is emailed.' : months > 1 ? 'A receipt goes to your email after each payment.' : 'A receipt is on its way to your email.');
+  if (STATEMENT) say.push(`Your card statement will say ${STATEMENT}.`); say.push('Questions' + (months > 1 ? ', or want to stop the payments' : '') + '? Write to info@kingstonkeilim.org.');
+  $('tyl').replaceChildren(...say.map(t => { const e = document.createElement('li'); e.textContent = t; return e; }));
+  $('tyn').textContent = ''; $('tyr').hidden = $('thr').hidden = !paper; showPaper(false); $('ty').showModal(); $('ty').scrollTop = 0; $('tyt').focus({preventScroll: true});
+}
+function showPaper(on) { $('tyb').hidden = on; $('rcb').hidden = !on; if (on) { $('rcx').replaceChildren(receipt(paper)); $('ty').scrollTop = 0; $('rcp').focus({preventScroll: true}); } }
+$('tyr').addEventListener('click', () => showPaper(true)); $('rcc').addEventListener('click', () => { showPaper(false); $('tyr').focus(); }); $('rcp').addEventListener('click', () => print());
+$('thr').addEventListener('click', () => { showPaper(true); $('ty').showModal(); });
+$('tygo').addEventListener('click', () => $('ty').close()); $('ty').addEventListener('close', () => { held = false; scrollTo({top: 0, behavior: 'auto'}); kick(); });
+$('tys').addEventListener('click', async () => {
+  if (PRACTICE) { $('tyn').textContent = 'On the real page, this shares the link with a friend.'; return; }
+  const url = location.origin + location.pathname, m = {title: 'Kingston Keilim Mikvah', text: 'I just helped build the Kingston Keilim Mikvah. Come see how far we are.', url};
+  try { if (navigator.share) await navigator.share(m); else { await navigator.clipboard.writeText(url); $('tyn').textContent = 'The link is copied. Paste it in a message to a friend.'; } } catch (e) { if (e.name !== 'AbortError') $('tyn').textContent = 'The link is ' + url; }
+});
+async function ask(path, body) {
+  const r = await fetch(SERVICE.replace(/\/$/, '') + path, body ? {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify(body)} : {cache: 'no-store'}), j = await r.json().catch(() => ({}));
+  if (!r.ok) throw Error(j.error || 'Something went wrong. Nothing was charged. Please try again.'); return j;
+}
+$('adds').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; gift = +b.dataset.g; $('any').value = ''; does(); tryGift(); });
+let wait = 0;
+$('any').addEventListener('input', () => { const n = Math.round(Number($('any').value.replace(/[$,\s]/g, '')) * 100) / 100; gift = n >= 1 && n < 1e7 ? n : 0; does(); clearTimeout(wait); if (gift) wait = setTimeout(tryGift, 900); else if (trial) goLive(); });
+$('anyf').addEventListener('submit', e => { e.preventDefault(); clearTimeout(wait); $('any').blur(); tryGift(); });
+for (const b of [$('lift'), $('lift2')]) b.addEventListener('click', () => {      // rounding up only happens when the donor presses it
+  clearTimeout(wait); gift = +b.value; $('any').value = GIFTS.includes(gift) ? '' : gift.toLocaleString('en-US');
+  if (b.id === 'lift2') { $('amount').value = gift; terms(); $('amount').focus(); }
+  does(); tryGift(); if (b.id === 'lift') $('give').focus({preventScroll: true});
+});
+$('six').addEventListener('click', () => openForm(true)); $('form').addEventListener('input', terms);
+for (const b of [$('give'), $('give2'), $('give3')]) b.addEventListener('click', openForm);
+$('dlg').addEventListener('click', e => { if (e.target === $('dlg') && e.detail) { const q = $('dlg').getBoundingClientRect(); if (e.clientX < q.left || e.clientX > q.right || e.clientY < q.top || e.clientY > q.bottom) $('dlg').close(); } });   // a tap outside closes it
+/* The Give button follows along once the first one is out of sight. */
+{ let a = true, b = false; const show = () => $('give3').classList.toggle('off', a || b), io = new IntersectionObserver(l => { for (const e of l) if (e.target === $('give')) a = e.isIntersecting || e.boundingClientRect.top > 0; else b = e.isIntersecting; show(); }); io.observe($('give')); io.observe($('give2')); }
+$('hide').addEventListener('change', hidden); $('no').addEventListener('click', () => $('dlg').close()); $('form').addEventListener('input', () => say(''));
+$('form').addEventListener('submit', async e => {
+  e.preventDefault(); if (busy) return; say(''); const b = check(); if (!b) return;
+  if (PRACTICE) { $('form').hidden = true; $('pay').hidden = false; $('payt').textContent = `On the real page, Stripe's secure page opens here and asks for the card and billing address for ${b.months > 1 ? `${money(b.now)} today and the same every month, ${MONTHS} payments in all` : money(b.amount)}. In this practice version no card is needed.`; $('yes').focus(); return; }
+  busy = $('go').disabled = true; $('go').textContent = 'Opening the payment page';
+  try { const j = await ask('/give', b); try { sessionStorage.setItem('shownName', b.display); } catch {} location.assign(j.url); }
+  catch (x) { say(x instanceof TypeError ? 'No connection. Nothing was charged. Please try again.' : x.message); busy = $('go').disabled = false; $('go').textContent = 'Continue to payment'; }
+});
+addEventListener('pageshow', e => { if (e.persisted) { busy = $('go').disabled = false; $('go').textContent = 'Continue to payment'; } });
+$('dec').addEventListener('click', () => { $('form').hidden = false; $('pay').hidden = true; say('The card was declined. Nothing was charged and the total did not change.'); });
+$('yes').addEventListener('click', () => { const b = check(); if (!b) return; $('dlg').close(); held = true; mine = b.display; preview = playing = false; trial = 0; shown = top(); $('any').value = ''; news({raised: cents(real + b.now * b.months), donors: [{n: b.shown === 'name' ? b.display : null, a: b.now * b.months}, ...names]}); thank(b.now * b.months, '', b.months);
+  thankPage(cents(b.now * b.months), b.months, b.now, {practice: true, org: NONPROFIT, address: ADDRESS, ein: EIN, name: b.receipt, how: 'Card', no: 'PRACTICE', lines: [{c: Math.round(b.now * 100), d: Date.now()}]}); $('form').reset(); hidden(); });
+
+$('play').addEventListener('click', () => preview ? goLive() : watch(0, GOAL));
+$('steps').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const s = STEPS[+b.dataset.i]; watch(s.from + 1, s.to); scrollTo({top: 0, behavior: still ? 'auto' : 'smooth'}); });
+
+/* Live news: asks for the total every 4 seconds, then every 20 after five quiet minutes, and never while the tab is hidden. */
+let timer = 0, active = Date.now(), back = 0;
+async function poll() {
+  clearTimeout(timer); if (document.hidden) return;
+  try { const j = await ask('/total'); news({raised: j.raised / 100, donors: j.donors.map(g => ({n: g.n, a: g.c / 100}))}); } catch (e) { if (!ready) $('nxd').textContent = 'The total could not be loaded. Trying again.'; }
+  timer = setTimeout(poll, Date.now() - active < 3e5 ? 4000 : 20000);
+}
+async function returned() {
+  const q = new URLSearchParams(location.search), id = q.get('gift'); if (!id && !q.has('stopped')) return;
+  history.replaceState(null, '', location.pathname);
+  if (!id) { thank(0, 'stopped'); return; }
+  thank(0, 'wait'); try { mine = sessionStorage.getItem('shownName') || ''; } catch {}
+  for (let i = 0; i < 40; i++) {
+    try { const j = await ask('/gift/' + encodeURIComponent(id)); if (j.paid) { back = (j.months > 1 ? j.promised : j.cents) / 100; thank(back, '', j.months); const sum = back; held = true; await poll(); if (!ready) { held = false; return; }
+      const r = j.receipt; thankPage(sum, j.months, j.months > 1 ? j.promised / j.months / 100 : sum, r && {...r, practice: !r.live, org: NONPROFIT, address: ADDRESS, ein: EIN, how: 'Card'}); return; } } catch {}
+    await new Promise(r => setTimeout(r, i < 15 ? 1000 : 3000));
+    if (i === 14) { thank(0, 'slow'); poll(); }
+  }
+}
+try {
+  model = MikvahModel($('view'), STEPS, () => { const c = document.querySelector('.side'); return getComputedStyle(c).position === 'absolute' ? c.offsetWidth + 40 : 0; }); model.set(0); requestAnimationFrame(() => setTimeout(() => $('view').classList.remove('wait'), 60));
+  $('back').addEventListener('click', () => model.view()); $('zin').addEventListener('click', () => model.zoom(.85)); $('zout').addEventListener('click', () => model.zoom(1.18));
+} catch (err) {
+  console.error(err); $('view').hidden = true; document.querySelector('.tools').hidden = true; const im = new Image(); im.className = 'fail'; im.alt = 'The finished mikvah'; im.src = 'finished.jpg'; document.querySelector('.view').prepend(im);
+}
+const IDS = ['receipt', 'email', 'display', 'amount'], hot = window.claude && window.claude.hot;
+if (hot && hot.snapshot) hot.snapshot(() => ({f: IDS.map(i => $(i).value), hide: $('hide').checked, six: plan(), gift, open: $('dlg').open, real, names}));
+function boot(d) {
+  const o = d && d.f ? d : null; if (o) { gift = o.gift; if (gift && !GIFTS.includes(gift)) $('any').value = gift; $('hide').checked = o.hide; } does(); paint();
+  if (PRACTICE) news(o ? {raised: o.real, donors: o.names} : {raised: PRACTICE_TOTAL, donors: PRACTICE_DONORS});
+  else { for (const x of ['pointerdown', 'keydown', 'scroll']) addEventListener(x, () => { active = Date.now(); }, {passive: true}); document.addEventListener('visibilitychange', poll); returned().finally(poll); }
+  if (o && o.open) openForm(); if (o) IDS.forEach((i, k) => { $(i).value = o.f[k]; }); if (o && o.six) { $('six6').disabled = false; $('six6').checked = true; } if (o) terms();
+}
+hot && hot.ready ? hot.ready(boot) : boot(hot && hot.data);
+}
+</script>
+</body></html>
