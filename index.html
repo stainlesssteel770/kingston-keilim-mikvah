@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Kingston Keilim Mikvah</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Help build a mikvah for keilim in Kingston. Choose a gift and watch how far it brings the building.">
+<meta name="description" content="Help build a mikvah for keilim in Kingston. Choose any amount and see what your gift helps build.">
 <meta name="theme-color" content="#0f5257">
-<meta property="og:type" content="website"><meta property="og:title" content="Help us build the Kingston Keilim Mikvah"><meta property="og:description" content="Choose a gift and watch how far it brings the building.">
+<meta property="og:type" content="website"><meta property="og:title" content="Help build the Kingston Keilim Mikvah"><meta property="og:description" content="Choose any amount and see what your gift helps build.">
 <meta property="og:url" content="https://kingstonkeilim.org/"><meta property="og:image" content="https://kingstonkeilim.org/finished.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%230f5257'/%3E%3Cpath d='M14 28c6-7 12 7 18 0s12 7 18 0M14 41c6-7 12 7 18 0s12 7 18 0' fill='none' stroke='%23ffb98a' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -79,8 +79,9 @@ fieldset{border:0;margin:0;padding:0}legend{font-weight:600;font-size:15px;paddi
 .plain{min-height:48px;border-radius:99px;font-weight:600;color:#0b6963}.plain:hover{background:var(--foam)}.err{color:#a3241a;background:#fdeceA;border-radius:16px;padding:10px 16px;font-size:15px}.err:empty{display:none}
 
 #tyt:focus,#tyt:focus-visible{outline:0}
+h1{text-wrap:wrap}h1 span{white-space:nowrap}h1 .in2{display:block}.for{margin-top:8px;color:var(--soft);font-size:16px;line-height:1.4}
 </style>
-<style id="mid" media="(min-width:861px) and (max-width:1120px)">.top{--card:360px;--gap:14px}nav a:not(.brand){display:none}.side{padding:22px 20px 16px}h1{font-size:22px}.cap{max-width:calc(100% - var(--card) - 3*var(--gap))}.tools{bottom:auto;top:var(--gap)}</style>
+<style id="mid" media="(min-width:861px) and (max-width:1120px)">.top{--card:360px;--gap:14px}nav a:not(.brand){display:none}.side{padding:22px 20px 16px}h1{font-size:21px}.cap{max-width:calc(100% - var(--card) - 3*var(--gap))}.tools{bottom:auto;top:var(--gap)}</style>
 <style id="phone" media="(max-width:860px)">
 /* The phone version. Everything here is in plain pixels, so it also works when a phone shows the page as if it were a wide screen (see the script below). */
 body{font-size:18px}h2{font-size:36px}
@@ -93,7 +94,7 @@ nav{position:static;order:-1;flex:none;height:60px;padding:0 10px;border-radius:
 .cap{position:static;flex:none;gap:12px;min-height:64px;padding:7px 72px 7px 12px;border-radius:0 0 28px 28px;box-shadow:none;max-width:none}.cap b{font-size:18px;line-height:1.2}.cap em{display:none}.cap span{font-size:16px;line-height:1.3}#play{width:48px;height:48px}
 .tools{right:12px;bottom:8px;padding:0;box-shadow:none;background:none}.tools button{width:48px;height:48px;background:var(--foam)}#zin,#zout{display:none!important}
 .side{position:relative;z-index:1;inset:auto;width:auto;max-height:none;overflow:visible;box-shadow:none;border-radius:0;padding:26px 18px 8px;max-width:600px;margin:auto}
-h1{font-size:30px;line-height:1.12}.big{margin-top:14px}.big .n{font-size:56px}.big p{font-size:18px}.bar{height:20px;margin:12px 0 18px}
+h1{font-size:26px;line-height:1.15}.big{margin-top:14px}.big .n{font-size:56px}.big p{font-size:18px}.bar{height:20px;margin:12px 0 18px}
 .next b{font-size:23px}.next p{font-size:18px;line-height:1.45;margin-top:4px}.thanks{font-size:18px}.thanks b{font-size:25px}
 .pick{margin:22px -6px 0;padding:12px}.adds button{min-height:58px;font-size:20px}.any input{height:60px;font-size:20px;padding:0 112px 0 36px}.any span::before{line-height:60px;font-size:20px}.any button{height:48px;top:6px;right:6px;font-size:17px;padding:0 20px}
 .does{font-size:18px;margin-top:16px}.lift{font-size:18px}.lift span{padding:14px 18px 14px 14px}.lift svg{width:40px;height:40px;padding:10px}
@@ -126,13 +127,13 @@ button,input{word-spacing:inherit}
 <p class="draft" id="draft" hidden>Practice only. Payments are pretend, and nothing you type is saved or sent.</p>
 <main>
 <div class="top" id="top">
-  <div class="stage"><div class="view"><canvas id="view" class="wait" role="img" aria-label="3D model of the keilim mikvah at this stage of building"></canvas></div>
+  <div class="stage"><div class="view"><canvas id="view" class="wait" role="img" aria-label="3D model of the Keilim Mikvah at this stage of building"></canvas></div>
     <nav aria-label="Page"><a class="brand" href="#top" style="padding-left:0"><svg viewBox="0 0 64 64" fill="none" stroke="#ffb98a" stroke-width="4.5" stroke-linecap="round" aria-hidden="true"><path d="M17 27c5-6 10 6 15 0s10 6 15 0M17 39c5-6 10 6 15 0s10 6 15 0"/></svg>Kingston Keilim Mikvah</a><a href="#plan">The plan</a><a href="#donors">Donors</a><a href="#finished">The finished mikvah</a></nav>
     <div class="cap"><button id="play" aria-label="Play the whole build"></button><div aria-live="polite"><em id="nowk"></em><b id="nowt">Loading the model</b><span id="nowd"></span></div></div>
     <div class="tools"><button id="zin" aria-label="Closer"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button><button id="zout" aria-label="Farther"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button><button id="back" aria-label="Back to the best view" title="Back to the best view"><svg viewBox="0 0 20 20"><path d="M4 10a6 6 0 1 1 2 4.5M4 16v-4h4"/></svg></button></div>
   </div>
   <div class="side">
-    <h1>How far can you help us get?</h1>
+    <h1>Help build the <span>Keilim Mikvah</span> <span class="in2">in Kingston, PA</span></h1><p class="for">Choose a gift and see what it helps build.</p>
     <div class="big"><div class="n" id="amt">$0</div><p id="of">raised of $60,000</p></div>
     <div class="bar" id="bar" role="progressbar" aria-label="Raised so far" aria-valuemin="0"><u></u><i></i></div>
     <div class="next"><b id="nxt"></b><p id="nxd"></p></div>
@@ -146,9 +147,9 @@ button,input{word-spacing:inherit}
     <p class="to">Secure payment through Stripe. Your gift goes to the <b>Kingston Keilim Mikvah</b>, a project of <span data-np></span>.</p>
   </div>
 </div>
-<section class="in" id="plan"><h2>Watch each part fill up</h2><p class="lead">Every part of the mikvah fills with water as its money comes in. Choose one to see it being built.</p><ol class="steps" id="steps"></ol></section>
+<section class="in" id="plan"><h2>Watch each part fill up</h2><p class="lead">Every part of the mikvah fills with water as gifts like yours come in. Choose one to see what you can help build.</p><ol class="steps" id="steps"></ol></section>
 <section class="who" id="donors"><div class="in"><h2>Thank you</h2><p class="lead" id="whol"></p><ul id="names"></ul><div class="rest"><button type="button" id="more" hidden></button><span id="left" aria-live="polite"></span></div></div></section>
-<section class="in end" id="finished"><div><h2>What it all leads to</h2><p class="lead">Pull up, open the window, toivel, and go home. This is the picture of the finished mikvah.</p><button class="go" id="give2">Help build it</button></div><img src="finished.jpg" width="1500" height="1050" loading="lazy" alt="The finished keilim mikvah in the evening, with a teal awning and two lit windows"></section>
+<section class="in end" id="finished"><div><h2>What your gift leads to</h2><p class="lead">A family pulls up, opens the window, toivels, and goes home. You can make that happen.</p><button class="go" id="give2">Help build it</button></div><img src="finished.jpg" width="1500" height="1050" loading="lazy" alt="The finished Keilim Mikvah in the evening, with a teal awning and two lit windows"></section>
 </main>
 <footer><div class="in"><span class="brand"><svg viewBox="0 0 64 64" fill="none" stroke="#ffb98a" stroke-width="4.5" stroke-linecap="round" aria-hidden="true"><path d="M17 27c5-6 10 6 15 0s10 6 15 0M17 39c5-6 10 6 15 0s10 6 15 0"/></svg>Kingston Keilim Mikvah</span><p><a href="mailto:info@kingstonkeilim.org">info@kingstonkeilim.org</a><a href="gift.html">About your gift</a><a href="privacy.html">Privacy</a></p><p class="recv">A project of <span data-np></span>, the nonprofit that receives the gifts. <span data-ad></span>.</p><p class="recv" data-pu></p></div></footer>
 <button class="go float off" id="give3">Give</button>
@@ -182,7 +183,7 @@ button,input{word-spacing:inherit}
 const STEPS = [
   {cost: 5000, t: 'Drawings and permits', pays: 'the drawings and permits', help: 'finish the drawings and permits', d: 'The plans are made, ready for the permits.',
    m: [[.03, 'A table goes up'], [.08, 'The front blueprint is unrolled'], [.12, 'The pool blueprint is unrolled'], [.15, 'The tools are ready'], [.22, 'The opening is drawn on the wall'], [.28, 'The left window is drawn'], [.34, 'The right window is drawn'], [.42, 'The door is drawn'], [.5, 'The pool is drawn'], [.55, 'The water line is drawn'], [.62, 'The awning is drawn'], [.67, 'The poster board is up'], [.72, 'The color picture is up'], [.755, 'The side blueprint is up'], [.79, 'The plans are on the board'], [.825, 'The forms are on the board'], [.86, 'The two tablets are drawn'], [.895, 'The stone plates are drawn'], [.93, 'The table blueprints are checked'], [.965, 'The board is checked'], [1, 'The permits are covered']]},
-  {cost: 5000, t: 'The mikvah specialist', pays: 'the mikvah specialist', help: 'bring in the mikvah specialist', d: 'Now we know exactly where the pool goes.',
+  {cost: 5000, t: 'The mikvah specialist', pays: 'the mikvah specialist', help: 'bring down the mikvah specialist', d: 'Now we know exactly where the pool goes.',
    m: [[.035, 'The specialist arrives'], [.07, 'The first cone is out'], [.16, 'The area is closed off'], [.2, 'The measuring tool is set up'], [.225, 'The laser is on'], [.33, 'The left edge is marked'], [.44, 'The top edge is marked'], [.53, 'The right edge is marked'], [.62, 'The wall to remove is marked'], [.69, 'The water height is marked'], [.735, 'A small pool model is ready'], [.77, 'The stakes arrive'], [.87, 'The stakes are in the ground'], [.95, 'The string goes around'], [1, 'The place to dig is marked']]},
   {cost: 3500, t: 'Opening the wall', pays: 'opening the wall', help: 'open the wall', d: 'The roof is held up and the old wall comes out.',
    m: [[.03, 'The steel supports arrive'], [.08, 'The support beam arrives'], [.18, 'The steel supports stand up'], [.24, 'The support beam goes up'], [.31, 'The dumpster arrives'], [.36, 'The saw starts to cut'], [.55, 'The cut is finished'], [.68, 'The first pieces come out'], [.8, 'Half the wall is out'], [1, 'The wall is open']]},
@@ -230,7 +231,7 @@ const rows = [...document.querySelectorAll('#steps li')], still = matchMedia('(p
 /* Small movements: words fade over, and the marker slides to the chosen amount. */
 const swap = (e, t) => { if (e.textContent === t) return; e.textContent = t; if (!still && e.animate) e.animate([{opacity: 0, transform: 'translateY(7px)'}, {opacity: 1, transform: 'none'}], {duration: 380, easing: 'cubic-bezier(.22,.9,.3,1)'}); };
 function mark() { const n = GIFTS.indexOf(gift), i = $('adds').firstChild; i.style.opacity = n < 0 ? 0 : 1; if (n >= 0) i.style.transform = `translate(calc(${n % 3} * (100% + 6px)),calc(${Math.floor(n / 3)} * (100% + 6px)))`; }
-const PLAY = {go: ['Play the whole build', 'M6 3.5v13l11-6.5z'], stop: ['Stop', 'M5 5h10v10H5z'], home: ['Back to where we are now', 'M8.5 3 2 9.5 8.5 16v-4.3H18V7.3H8.5z']}; let face = '';
+const PLAY = {go: ['Play the whole build', 'M6 3.5v13l11-6.5z'], stop: ['Stop', 'M5 5h10v10H5z'], home: ['Back to where it stands now', 'M8.5 3 2 9.5 8.5 16v-4.3H18V7.3H8.5z']}; let face = '';
 
 /* real = the confirmed total. shown = where the 3D model stands. preview = the visitor is watching a step, not the real total. */
 let model = null, real = 0, ready = false, shown = 0, preview = false, playing = false, end = 0, raf = 0, last = 0, stepNow = -1, gift = 180, names = [], mine = '', busy = false, trial = 0, pace = 0, held = false;   // held = the building waits behind the thank-you page. trial = the gift being previewed, pace = its slowest dollars per second
@@ -240,11 +241,11 @@ function paint() {
   const m = STEPS[at(shown)], k = at(shown), v = preview || shown >= top() ? real : Math.floor(shown), i = v >= GOAL ? STEPS.length - 1 : at(v), s = STEPS[i], full = v >= GOAL, done = v >= s.to, n = done ? STEPS[i + 1] : s;
   $('amt').textContent = ready ? money(v) : '…'; $('bar').style.setProperty('--p', Math.min(100, v / GOAL * 100) + '%'); $('bar').setAttribute('aria-valuenow', Math.min(GOAL, v)); $('bar').setAttribute('aria-valuetext', money(v) + ' of ' + money(GOAL));
   rows.forEach((r, j) => { const q = STEPS[j]; const w = Math.max(0, Math.min(1, (v - q.from) / q.cost)), i = r.querySelector('i'); if (i.w !== w) { i.w = w; i.style.setProperty('--w', w * 100 + '%'); i.style.setProperty('--o', w > 0 && w < 1 ? 1 : 0); const z = r.querySelector('small:last-of-type'), t = w === 1 ? 'Paid for' : w > 0 ? money(Math.ceil(q.to - v)) + ' to go' : ''; if (z.textContent !== t) z.textContent = t; } });
-  const label = !preview ? 'Where we are now' : trial ? 'With your ' + money(trial) : 'Preview'; $('bar').style.setProperty('--g', trial && preview ? Math.min(100, (real + trial) / GOAL * 100) + '%' : '0%'); if ($('nowk').textContent !== label) $('nowk').textContent = label;
+  const label = !preview ? 'Where it stands now' : trial ? 'With your ' + money(trial) : 'Preview'; $('bar').style.setProperty('--g', trial && preview ? Math.min(100, (real + trial) / GOAL * 100) + '%' : '0%'); if ($('nowk').textContent !== label) $('nowk').textContent = label;
   if (k !== stepNow) { stepNow = k; rows.forEach((r, j) => j === k ? r.setAttribute('aria-current', 'step') : r.removeAttribute('aria-current')); swap($('nowt'), m.t); }
   const seen = m.m.filter(q => shown >= Math.round(m.from + q[0] * m.cost)).pop(), said = seen ? seen[1] : 'Getting started'; swap($('nowd'), said);
-  const nx = full ? 'The mikvah is paid for' : v > n.from ? 'Get us to the next step' : 'Help us start the next step'; swap($('nxt'), nx);
-  $('nxd').textContent = full ? 'Every part is covered. Thank you.' : `Help us ${n.help}. ${money(cents(n.to - Math.max(v, n.from)))} ${v > n.from ? 'more ' : ''}covers it.`;
+  const nx = full ? 'The Keilim Mikvah is paid for' : 'Get the mikvah to the next step'; swap($('nxt'), nx);
+  $('nxd').textContent = full ? 'Every part is covered. Thank you.' : `Help ${n.help}. ${money(cents(n.to - Math.max(v, n.from)))} ${v > n.from ? 'more ' : ''}covers it.`;
   const f = playing ? 'stop' : preview ? 'home' : 'go'; if (f !== face) { face = f; $('play').innerHTML = `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="${PLAY[f][1]}"/></svg>`; $('play').title = PLAY[f][0]; $('play').setAttribute('aria-label', PLAY[f][0]); }
   if (model) model.set(shown);
 }
@@ -267,7 +268,7 @@ function tryGift() {
 /* Every gift on its own line with its amount, the latest first. More lines open ten at a time. */
 const PAGE = 10; let open10 = PAGE;
 function drawNames(fresh) {
-  $('whol').textContent = names.length ? 'Thank you to everyone who is building the mikvah. Every gift counts.' : 'Your gift can be the first one here.';
+  $('whol').textContent = names.length ? 'Everyone on this list is helping build the Keilim Mikvah. Every gift counts.' : 'Your gift can be the first one here.';
   $('names').replaceChildren(...names.slice(0, open10).map(g => {
     const li = document.createElement('li'), n = document.createElement('span'), a = document.createElement('b');
     n.textContent = g.n || 'Anonymous'; a.textContent = money(g.a); if (!g.n) li.className = 'anon';
@@ -293,7 +294,7 @@ function does() {
   const up = lift(gift); showLift($('lift'), up); $('six').hidden = gift < MIN_PLAN || gift > 10000; $('six').textContent = `Or give ${money(monthly(gift))} a month for ${MONTHS} months`;
   if (!ready) { $('does').textContent = ''; return; }
   if (real >= GOAL) { $('does').textContent = 'The goal is reached. Extra gifts help keep the mikvah running.'; return; }
-  if (!gift) { $('does').textContent = `Every amount moves the building. Help us ${STEPS.find(s => s.to > real).help}.`; return; }
+  if (!gift) { $('does').textContent = `Every amount moves the building. Help ${STEPS.find(s => s.to > real).help}.`; return; }
   swap($('does'), cheer(gift));
 }
 const list = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a.at(-1) : a[0];
@@ -304,11 +305,11 @@ function lift(g) {
   if (!g || !ready || real >= GOAL) return null; const {s, gap, to} = lands(g); if (!s || to - s.from < 1 && s.from >= real || gap > g * .4) return null;
   const sum = Math.ceil(g + gap); return sum > 10000 && g <= 10000 ? null : {sum, s};
 }
-function showLift(b, up) { b.disabled = !up; b.parentNode.classList.toggle('on', !!up); if (up) { b.querySelector('b').textContent = `Round it up to ${money(up.sum)} and help us ${up.s.help}`; b.value = up.sum; } }
+function showLift(b, up) { b.disabled = !up; b.parentNode.classList.toggle('on', !!up); if (up) { b.querySelector('b').textContent = `Round it up to ${money(up.sum)} and help ${up.s.help}`; b.value = up.sum; } }
 function cheer(g) {
   const {to, fin, s, gap} = lands(g), mine = `Your ${money(g)} `; if (!s) return mine + 'would finish the whole mikvah. Thank you!';
-  const did = fin.length > 3 ? `covers the next ${fin.length} steps, all the way to "${fin.at(-1).t}".` : fin.length ? `helps us ${list(fin.map(x => x.help))}.` : 'gets us closer to the next step.';
-  const n = Math.ceil(gap / g), fresh = to - s.from < 1, more = lift(g) ? fin.length ? `Only ${money(gap)} more and we can finish the step after that too.` : `Only ${money(gap)} more and this step is finished.` : fresh ? `Next, we ${s.help}.` : n === 1 ? `One more gift like this and we can ${s.help}.` : n <= 300 ? `${n} more gifts like this and we can ${s.help}.` : `Every dollar helps us ${s.help}.`;
+  const did = fin.length > 3 ? `covers the next ${fin.length} steps, all the way to "${fin.at(-1).t}".` : fin.length ? `helps ${list(fin.map(x => x.help))}.` : `goes toward ${s.pays}.`;
+  const n = Math.ceil(gap / g), then = fin.length ? s.help : 'cover the rest', fresh = to - s.from < 1, more = lift(g) ? fin.length ? `Only ${money(gap)} more finishes the step after that too.` : `Only ${money(gap)} more and this step is finished.` : fresh ? `The next step is ${s.pays}.` : n === 1 ? `One more gift like yours will ${then}.` : n <= 300 ? `${n} more gifts like yours will ${then}.` : `Every dollar helps ${s.help}.`;
   return mine + did + ' ' + more;
 }
 
@@ -334,7 +335,7 @@ function check() {
 }
 function thank(amount, state, months) {
   $('thanks').hidden = false; $('tht').textContent = state === 'wait' ? 'Checking with Stripe' : state === 'slow' ? 'Your payment is still being confirmed' : state === 'stopped' ? 'No payment was made' : 'Thank you for ' + money(amount);
-  $('thd').textContent = state === 'wait' ? 'This takes a few seconds.' : state === 'slow' ? 'The total updates by itself once Stripe confirms it. Please do not pay twice.' : state === 'stopped' ? 'You can try again whenever you like.' : months > 1 ? `Your first of ${months} monthly payments, ${money(amount / months)}, went through. The full ${money(amount)} is counted, and the building just moved forward.` : 'It is counted, and the building just moved forward.';
+  $('thd').textContent = state === 'wait' ? 'This takes a few seconds.' : state === 'slow' ? 'The total updates by itself once Stripe confirms it. Please do not pay twice.' : state === 'stopped' ? 'You can try again whenever you like.' : months > 1 ? `Your first of ${months} monthly payments, ${money(amount / months)}, went through. The full ${money(amount)} is counted, and your gift just moved the building forward.` : 'Your gift just moved the building forward.';
 }
 function receipt(r) {
   const el = (t, x, c) => { const e = document.createElement(t); if (x) e.textContent = x; if (c) e.className = c; return e; }, day = d => new Date(d).toLocaleDateString('en-US', {timeZone: 'America/New_York', month: 'long', day: 'numeric', year: 'numeric'});
@@ -343,15 +344,15 @@ function receipt(r) {
   const top = el('div', '', 'from'); top.append(el('b', 'Kingston Keilim Mikvah'), el('span', 'A project of ' + r.org), el('span', r.address)); box.append(top);
   box.append(el('h3', 'Donation receipt'), el('p', `Thank you for your donation to the Kingston Keilim Mikvah, a project of ${r.org.replace(/,? Inc\.?$/, '')}.`, 'thx')); row('Received by', r.org + ', a nonprofit, ' + r.address); if (r.ein) row('Tax number (EIN)', r.ein); row('Received from', r.name);
   if (r.lines.length > 1) r.lines.forEach((l, i) => row('Payment ' + (i + 1) + ', ' + day(l.d), usd(l.c))); else row('Date', day(r.lines[0].d));
-  row('Given by', r.how); row('For', 'The building of the Kingston keilim mikvah'); row('Receipt number', r.no); row(r.lines.length > 1 ? 'Total received' : 'Amount', usd(sum), 'sum');
+  row('Given by', r.how); row('For', 'The building of the Kingston Keilim Mikvah'); row('Receipt number', r.no); row(r.lines.length > 1 ? 'Total received' : 'Amount', usd(sum), 'sum');
   box.append(dl, el('p', 'No goods or services were given in exchange for this gift.', 'nog'), el('p', 'Please keep this receipt with your tax papers.')); return box;
 }
 /* The thank-you page. It opens only after Stripe has confirmed the payment; the building moves when the donor closes it. */
-let paper = null;
+let paper = null; const HELPED = 'It brings families in Kingston closer to having a Keilim Mikvah.';
 function thankPage(amount, months, first, r) {
   paper = r && r.lines.length && r.lines.some(l => l.c > 0) ? r : null; const now = real, was = cents(now - amount), fin = STEPS.filter(s => s.to > was && s.to <= now), on = STEPS.find(s => s.to > now);
   $('tyt').textContent = 'Thank you' + (r && r.name ? ', ' + r.name : ''); $('tya').textContent = money(amount);
-  $('tyd').textContent = !on ? 'The whole mikvah is now paid for. Your gift covered the last of the cost.' : fin.length > 3 ? `Your gift helped cover the cost of ${fin.length} steps, all the way to "${fin.at(-1).t}". The next cost to cover is ${on.pays}.` : fin.length ? `Your gift helped cover the cost of ${fin.map(s => s.pays).join(', ').replace(/, (?=[^,]*$)/, ', and ')}. The next cost to cover is ${on.pays}.` : `Your gift goes toward the cost of ${on.pays}.`;
+  $('tyd').textContent = !on ? 'The whole mikvah is now paid for. Your gift covered the last of the cost.' : fin.length > 3 ? `Your gift helped cover the cost of ${fin.length} steps, all the way to "${fin.at(-1).t}". ${HELPED}` : fin.length ? `Your gift helped cover the cost of ${fin.map(s => s.pays).join(', ').replace(/, (?=[^,]*$)/, ', and ')}. ${HELPED}` : `Your gift goes toward the cost of ${on.pays}. ${HELPED}`;
   const say = [months > 1 ? `Your first of ${months} monthly payments, ${money(first)}, went through. The next ones come off your card once a month and stop by themselves after the last one.` : 'Your payment went through.'];
   say.push(PRACTICE ? 'On the real page, a receipt also goes to your email.' : r && r.practice ? 'Stripe is in practice mode, so no receipt is emailed.' : months > 1 ? 'A receipt goes to your email after each payment.' : 'A receipt is on its way to your email.');
   if (STATEMENT) say.push(`Your card statement will say ${STATEMENT}.`); say.push('Questions' + (months > 1 ? ', or want to stop the payments' : '') + '? Write to info@kingstonkeilim.org.');
@@ -364,7 +365,7 @@ $('thr').addEventListener('click', () => { showPaper(true); $('ty').showModal();
 $('tygo').addEventListener('click', () => $('ty').close()); $('ty').addEventListener('close', () => { held = false; scrollTo({top: 0, behavior: 'auto'}); kick(); });
 $('tys').addEventListener('click', async () => {
   if (PRACTICE) { $('tyn').textContent = 'On the real page, this shares the link with a friend.'; return; }
-  const url = location.origin + location.pathname, m = {title: 'Kingston Keilim Mikvah', text: 'I just helped build the Kingston Keilim Mikvah. Come see how far we are.', url};
+  const url = location.origin + location.pathname, m = {title: 'Kingston Keilim Mikvah', text: 'I just helped build the Kingston Keilim Mikvah. Come see what your gift can help build.', url};
   try { if (navigator.share) await navigator.share(m); else { await navigator.clipboard.writeText(url); $('tyn').textContent = 'The link is copied. Paste it in a message to a friend.'; } } catch (e) { if (e.name !== 'AbortError') $('tyn').textContent = 'The link is ' + url; }
 });
 async function ask(path, body) {

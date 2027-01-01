@@ -8,7 +8,7 @@ const EIN = '45-2915535';
 // Its mailing address, shown at the bottom of the page and on the privacy page. Keep it the same as the public address in Stripe.
 const ADDRESS = '425 Tioga Ave, Kingston, PA 18704';
 // What gifts are for, shown in the giving form and at the bottom of the page.
-const PURPOSE = 'Your gift helps pay for the drawings, permits and building of the keilim mikvah.';
+const PURPOSE = 'Your gift helps pay for the drawings, permits and building of the Keilim Mikvah.';
 // How the gift is named on card statements. Keep it the same as in Stripe. Empty = the thank-you page does not mention it.
 const STATEMENT = 'KINGSTON KEILIM MIKVAH';
 // The starting total in practice mode, in dollars. With the service on, the total comes from there.
